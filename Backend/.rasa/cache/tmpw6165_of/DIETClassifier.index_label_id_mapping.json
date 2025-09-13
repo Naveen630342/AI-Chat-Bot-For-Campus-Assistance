@@ -1,0 +1,15 @@
+{
+  "0": "affirm",
+  "1": "ask_college_timings",
+  "2": "ask_courses",
+  "3": "ask_departments",
+  "4": "ask_events",
+  "5": "ask_exams",
+  "6": "ask_staff",
+  "7": "bot_challenge",
+  "8": "deny",
+  "9": "goodbye",
+  "10": "greet",
+  "11": "mood_great",
+  "12": "mood_unhappy"
+}

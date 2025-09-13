@@ -1,0 +1,18 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_any_info\"}}]": "action_gemini_enhancer",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_any_info\"}}, {\"prev_action\": {\"action_name\": \"action_gemini_enhancer\"}, \"user\": {\"intent\": \"ask_any_info\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [],
+    "rules_for_loop_unhappy_path": {},
+    "rules_not_in_stories": [
+      "predicting default action with intent restart",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_any_info\"}}, {\"prev_action\": {\"action_name\": \"action_gemini_enhancer\"}, \"user\": {\"intent\": \"ask_any_info\"}}]",
+      "predicting default action with intent session_start",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_any_info\"}}]",
+      "predicting default action with intent back"
+    ]
+  }
+}
